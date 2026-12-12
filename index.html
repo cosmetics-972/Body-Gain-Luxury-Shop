@@ -5,7 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
-<title>Body Gain Luxury — Boutique en ligne &amp; commande WhatsApp</title>
+<title>Body Gain Luxury — Transforme-toi | Prise de poids, fesses &amp; hanches</title>
+<meta name="description" content="Body Gain Luxury, Martinique : sirop prise de poids, sirop fesses & hanches, crème fessier et coaching personnalisé. Commande WhatsApp au 0696 70 54 82.">
+<meta property="og:title" content="Body Gain Luxury — Transforme-toi">
+<meta property="og:description" content="Vente de produits Cosmetics, coaching personnalisé + résultats concrets. Prise de poids, courbes et confiance en soi.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cosmetics-972.github.io/Body-Gain-Luxury-Shop/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -163,12 +168,24 @@ footer{border-top:1px solid var(--line);padding:22px 0 110px;color:var(--muted);
   .toast{bottom:96px}
 }
 @media (prefers-reduced-motion: reduce){ .toast.show{animation:none} html{scroll-behavior:auto} }
+
+.coach-grid,.routine-grid,.more-grid{display:grid;gap:16px}
+.coach-card,.routine-card{background:var(--dark);color:#f7eeda;border-radius:24px;padding:24px;border:1px solid #3a2d1a}
+.coach-card h3,.routine-card h3{font-family:'Playfair Display',serif;font-size:24px;margin:0 0 10px;color:#e8c883}
+.coach-card p,.routine-card p{color:#d8cbb2;margin:0}
+.more-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.more-card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#fff}
+.more-body{padding:18px;display:grid;gap:10px}
+.more-body h3{font-family:'Playfair Display',serif;margin:0;font-size:22px}
+.more-body p{color:var(--muted);margin:0}
+@media(min-width:760px){.coach-grid,.routine-grid{grid-template-columns:repeat(3,1fr)}.more-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.more-grid{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head>
 <body>
 <header class="topbar"><div class="wrap topbar-in">
   <div class="logo">Body Gain<span>Luxury</span></div>
-  <nav class="nav"><a href="#produits">Boutique</a><a href="#pack">Le Pack</a><a href="#panier">Panier</a><a href="#contact">Contact</a></nav>
+  <nav class="nav"><a href="#produits">Boutique</a><a href="#pack">Le Pack</a><a href="#coaching">Coaching</a><a href="#routine">Routine</a><a href="#panier">Panier</a><a href="#contact">Contact</a></nav>
   <div class="top-actions">
     <a class="btn btn-outline call-btn" href="tel:+596696705482">0696 70 54 82</a>
     <button class="btn btn-gold cart-btn" id="headerCartBtn" type="button" aria-label="Voir mon panier">Panier<span class="cart-count" id="cartCount">0</span></button>
@@ -180,7 +197,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 110px;color:var(--muted);
     <div>
       <div class="eyebrow">Boutique en ligne — Prise de poids • Courbes • Masse</div>
       <h1>Des formes harmonieuses, <em>en toute confiance.</em></h1>
-      <p class="lead">Bienvenue dans la boutique Body Gain Luxury : ajoutez vos sirops et soins au panier, vérifiez votre total, puis envoyez votre commande sur WhatsApp en un clic. On vous confirme la disponibilité, le paiement et la livraison en direct.</p>
+      <p class="lead">Vente de produits Cosmetics, coaching personnalisé + résultats concrets. Transforme-toi : ajoutez vos sirops et soins au panier, puis envoyez votre commande sur WhatsApp en un clic. On vous confirme la disponibilité, le paiement et la livraison en direct.</p>
       <div class="hero-cta">
         <a class="btn btn-gold" href="#produits">Découvrir la boutique</a>
         <button class="btn btn-outline" type="button" data-open-cart>Voir mon panier</button>
@@ -314,7 +331,34 @@ footer{border-top:1px solid var(--line);padding:22px 0 110px;color:var(--muted);
     </div>
   </section>
 
-  <section id="contact" style="padding-top:6px">
+  
+  <section id="coaching">
+    <div class="sec-head"><div><div class="eyebrow">Coaching personnalisé + résultats concrets</div><h2>Transforme-toi, on t'accompagne</h2><p class="sub">Tu n'achètes pas juste un produit : on t'aide à choisir selon ton objectif, puis on suit ta routine avec toi sur WhatsApp.</p></div></div>
+    <div class="coach-grid">
+      <div class="coach-card"><h3>1. Ton objectif</h3><p>Prise de poids globale, fesses et hanches plus galbées, ou routine complète : dis-nous ce que tu veux, on te conseille le bon produit.</p></div>
+      <div class="coach-card"><h3>2. Ta routine</h3><p>Sirop, crème et conseils du quotidien, adaptés à ton rythme. La régularité fait la différence, jour après jour.</p></div>
+      <div class="coach-card"><h3>3. Ton suivi</h3><p>Une question, un doute, un résultat à partager ? Écris-nous sur WhatsApp au 0696 70 54 82, on te répond en direct.</p></div>
+    </div>
+  </section>
+  <section id="routine" style="padding-top:6px">
+    <div class="sec-head"><div><div class="eyebrow">La routine Body Gain Luxury</div><h2>Simple, chaque jour</h2></div></div>
+    <div class="routine-grid">
+      <div class="routine-card"><h3>Le matin</h3><p>Ton sirop selon les conseils reçus, un petit-déjeuner nourrissant et un grand verre d'eau pour bien démarrer.</p></div>
+      <div class="routine-card"><h3>Dans la journée</h3><p>Des repas réguliers et équilibrés, une collation si tu as faim, et un peu de mouvement pour tonifier tes formes.</p></div>
+      <div class="routine-card"><h3>Le soir</h3><p>Ta crème fessier en massage circulaire, puis du repos : c'est aussi la nuit que ton corps se construit.</p></div>
+    </div>
+    <p class="sub" style="margin-top:16px">Chaque corps est différent et les résultats varient selon la régularité. En cas de grossesse, d'allaitement, de traitement médical ou de doute, demande l'avis d'un professionnel de santé avant utilisation.</p>
+  </section>
+  <section id="plus-produits" style="padding-top:6px">
+    <div class="sec-head"><div><div class="eyebrow">Aussi disponible sur commande</div><h2>Plus de formes, plus de choix</h2><p class="sub">Ces produits formes sont disponibles sur commande. Écris-nous sur WhatsApp pour le prix et la disponibilité du moment.</p></div></div>
+    <div class="more-grid">
+      <div class="more-card"><img src="https://cosmetics-972.github.io/images/produits/sirop-essence-feminine.svg" alt="Sirop Essence Féminine" loading="lazy"><div class="more-body"><h3>Sirop Essence Féminine</h3><p>Pour accompagner un bassin plus généreux et des courbes plus harmonieuses.</p><a class="btn btn-wa" href="https://wa.me/596696705482?text=Bonjour%20Body%20Gain%20Luxury%2C%20je%20veux%20le%20Sirop%20Essence%20F%C3%A9minine" target="_blank" rel="noopener">Prix sur WhatsApp</a></div></div>
+      <div class="more-card"><img src="https://cosmetics-972.github.io/images/produits/kit-booster.svg" alt="Kit Booster" loading="lazy"><div class="more-body"><h3>Kit Booster</h3><p>La routine booster pour sublimer tes formes, en cure régulière.</p><a class="btn btn-wa" href="https://wa.me/596696705482?text=Bonjour%20Body%20Gain%20Luxury%2C%20je%20veux%20le%20Kit%20Booster" target="_blank" rel="noopener">Prix sur WhatsApp</a></div></div>
+      <div class="more-card"><img src="https://cosmetics-972.github.io/images/produits/fessy.svg" alt="Fessy" loading="lazy"><div class="more-body"><h3>Fessy</h3><p>Sirop bassin et fesses, 100 % naturel, pour ta routine formes.</p><a class="btn btn-wa" href="https://wa.me/596696705482?text=Bonjour%20Body%20Gain%20Luxury%2C%20je%20veux%20Fessy" target="_blank" rel="noopener">Prix sur WhatsApp</a></div></div>
+      <div class="more-card"><img src="https://cosmetics-972.github.io/images/produits/kits-volume-galbe.svg" alt="Kits Volume et Galbe" loading="lazy"><div class="more-body"><h3>Kits Volume &amp; Galbe</h3><p>Des kits pensés pour le volume et le galbe, selon ton objectif.</p><a class="btn btn-wa" href="https://wa.me/596696705482?text=Bonjour%20Body%20Gain%20Luxury%2C%20je%20veux%20les%20Kits%20Volume%20et%20Galbe" target="_blank" rel="noopener">Prix sur WhatsApp</a></div></div>
+    </div>
+  </section>
+<section id="contact" style="padding-top:6px">
     <div class="sec-head"><div><div class="eyebrow">On vous répond vite</div><h2>Contact</h2></div></div>
     <div class="contact-grid">
       <div class="contact-card">
@@ -335,6 +379,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 110px;color:var(--muted);
         <div class="faq" style="margin-top:14px">
           <details><summary>Combien de temps pour voir un résultat ?</summary><p>Chaque corps est différent. La régularité est la clé : suivez votre routine chaque jour et laissez le temps au produit d'agir. Écrivez-nous sur WhatsApp pour un conseil personnalisé.</p></details>
           <details><summary>Je ne sais pas quel produit choisir ?</summary><p>Pour l'appétit et la prise de poids globale, partez sur le Sirop Prise de Poids. Pour cibler fesses et hanches, choisissez le Sirop Fesse &amp; Hanches + la Crème, ou directement le Pack Fessy Perfect Body.</p></details>
+          <details><summary>Le coaching est-il inclus ?</summary><p>Oui, on te conseille avant l'achat et on suit ta routine avec toi sur WhatsApp. Écris-nous ton objectif au 0696 70 54 82, on te répond en direct.</p></details>
+          <details><summary>Où suivre Body Gain Luxury ?</summary><p>Sur Instagram @bodygainluxury et TikTok @bodygainluxury1 : produits, routines et conseils formes.</p></details>
           <details><summary>Comment se passe la commande ?</summary><p>Ajoutez vos produits au panier, puis envoyez la commande sur WhatsApp. On vous confirme la disponibilité, le paiement et la livraison en direct, avant tout envoi.</p></details>
         </div>
       </div>
