@@ -181,7 +181,21 @@ footer{border-top:1px solid var(--line);padding:22px 0 110px;color:var(--muted);
 @media(min-width:760px){.coach-grid,.routine-grid{grid-template-columns:repeat(3,1fr)}.more-grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1020px){.more-grid{grid-template-columns:repeat(4,1fr)}}
 </style>
-</head>
+<style id="jr-produit-entier-v1">
+/* Produits entiers, jamais coupés : logo et nom lisibles */
+body img{object-fit:contain!important;object-position:center center!important}
+.hero img,.hero-img img,.hero-photo img,header img,.banner img,[class*="hero"] img{object-fit:cover!important}
+.card img,.more-card img,.product img,.product-card img,.produit img,article img,.products img,.grid img,.grid3 img,.cards img,#nouveautes img,section img[alt]{
+ object-fit:contain!important;object-position:center center!important;
+ width:100%!important;height:380px!important;max-height:75vh!important;
+ background:#0b0b0b!important;padding:12px!important;box-sizing:border-box!important;
+}
+.card .ph,.ph{height:auto!important;min-height:0!important;overflow:visible!important;background:#0b0b0b!important}
+@media(max-width:640px){
+ .card img,.more-card img,.product img,.product-card img,.produit img,article img,.products img,.grid img,.grid3 img,.cards img,#nouveautes img,section img[alt]{height:340px!important;padding:8px!important}
+}
+.hero img,.hero-img img,.hero-photo img,header img,.banner img{height:auto!important;max-height:none!important;padding:0!important;background:transparent!important}
+</style></head>
 <body>
 <header class="topbar"><div class="wrap topbar-in">
   <div class="logo">Body Gain<span>Luxury</span></div>
